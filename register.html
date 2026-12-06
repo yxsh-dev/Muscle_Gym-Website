@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Join Muscle Gym | Registration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="registration-page">
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">M</span><span>MUSCLE<span class="accent"> GYM</span></span></a>
+    <a class="back-link" href="index.html">← BACK TO HOME</a>
+  </header>
+  <main class="register-main">
+    <div class="register-intro">
+      <p class="kicker">TAKE THE FIRST STEP</p>
+      <h1>LET'S GET<br><span>YOU STARTED.</span></h1>
+      <p>Fill in your details and take the first step towards a healthier, stronger you.</p>
+      <div class="register-perks"><span>✓ Supportive fitness environment</span><span>✓ Multiple training programs</span><span>✓ Guidance for your fitness journey</span></div>
+    </div>
+    <section class="form-card">
+      <p class="section-tag">MEMBERSHIP FORM / 01</p>
+      <h2>GYM REGISTRATION</h2>
+      <p class="form-subtitle">Tell us a little about yourself.</p>
+      <form id="registrationForm">
+        <div class="form-row">
+          <label>Full name<input type="text" name="fullName" placeholder="Enter your full name" required></label>
+          <label>Age<input type="number" name="age" placeholder="Your age" min="14" max="100" required></label>
+        </div>
+        <label>Email address<input type="email" name="email" placeholder="you@example.com" required></label>
+        <label>Phone number<input type="tel" name="phone" placeholder="Enter your phone number" pattern="[0-9+\-\s]{10,15}" required></label>
+        <label>Choose your program
+          <select name="program" required>
+            <option value="">Select a program</option>
+            <option>Weight Training</option><option>Cardio</option><option>CrossFit</option>
+            <option>Steam Room</option><option>Yoga and Zumba</option><option>Personal Training</option>
+          </select>
+        </label>
+        <label>Your fitness goal
+          <textarea name="goal" rows="3" placeholder="Tell us what you would like to achieve (optional)"></textarea>
+        </label>
+        <label class="check-label"><input type="checkbox" required> <span>I confirm that the information provided is correct.</span></label>
+        <button class="btn btn-primary submit-btn" type="submit">SUBMIT REGISTRATION <span>↗</span></button>
+        <p class="form-message" id="formMessage" role="status"></p>
+      </form>
+      <p class="privacy-note">Demo form: your details are not sent to a server or stored in a database.</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
